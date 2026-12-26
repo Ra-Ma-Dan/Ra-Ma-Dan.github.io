@@ -959,7 +959,7 @@ h1, h2, h3, h4 {
    ========================================================================== */
 .exp-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 22px;
   margin-bottom: 46px;
 }
@@ -1093,10 +1093,11 @@ h1, h2, h3, h4 {
   background: var(--bg-card);
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-lg);
-  padding: 26px;
+  padding: 30px 26px;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  height: 100%;
+  gap:30px;
 }
 
 .form-head {
@@ -1119,7 +1120,6 @@ h1, h2, h3, h4 {
   font-size: 0.74rem;
   color: var(--text-secondary);
 }
-
 .field input,
 .field textarea {
   width: 100%;
@@ -1130,6 +1130,10 @@ h1, h2, h3, h4 {
   color: var(--text-primary);
   font-family: var(--font-body);
   font-size: 0.93rem;
+}
+
+.field textarea {
+  min-height: 10em;
 }
 
 .field input:focus,
@@ -1257,6 +1261,11 @@ h1, h2, h3, h4 {
   min-width: 520px;
   height: auto;
   display: block;
+}
+.footer-reserve{
+  text-align: center;
+  font-size: 15px;
+  color: gray;
 }
 
 #modalBoundaryWrap { display: none; }

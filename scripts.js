@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // 1. Dynamic Year
   const yearSpan = document.getElementById('yearSpan');
   if (yearSpan) yearSpan.textContent = new Date().getFullYear();
-
+ 
   // 2. Mobile Navigation
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
